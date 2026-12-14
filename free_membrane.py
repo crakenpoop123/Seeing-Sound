@@ -2,9 +2,9 @@ from manim import *
 import math
 import random
 
-amplitude = 2
+amplitude = 0.5
 length = 6
-tension = 40
+tension = 20
 density = 1
 
 membrane_width = 2 # x dir
@@ -12,7 +12,7 @@ membrane_length = 4 # y dir
 
 time_scale = 1
 
-animation_length = 1
+animation_length = 3
 
 class FreeMembraneVibration(ThreeDScene):
    def construct(self):
@@ -43,11 +43,11 @@ class FreeMembraneVibration(ThreeDScene):
 
    def membrane_vibration(self, x, y, z, t):
       u = x + membrane_width / 2
-      v = y + membrane_width / 2
+      v = y + membrane_length / 2
 
       mode_shape = math.sin(PI * u / membrane_width) * math.sin(PI * v / membrane_length)
 
-      time_amplitude = math.cos(self.frequency(1, 1) * t)
+      time_amplitude = math.cos(self.frequency(1, 1) * t * time_scale)
 
       displacement = amplitude * mode_shape * time_amplitude
 
@@ -56,4 +56,4 @@ class FreeMembraneVibration(ThreeDScene):
       return new_point
 
    def frequency(self, m, n):
-      return (tension / density) * PI * math.sqrt(m**0.5 / membrane_width**0.5 + n**0.5 / membrane_length**0.5)
+      return (tension / density) * PI * math.sqrt((m / membrane_width)**2 + (n / membrane_length)**2)
