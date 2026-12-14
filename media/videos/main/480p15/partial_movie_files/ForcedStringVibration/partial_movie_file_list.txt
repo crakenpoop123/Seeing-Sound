@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/main/480p15/partial_movie_files/ForcedStringVibration/2118183852_2533682596_3970956482.mp4'
