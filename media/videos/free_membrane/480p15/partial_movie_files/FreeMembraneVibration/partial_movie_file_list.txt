@@ -1,7 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/712144241_982700618_1067442120.mp4'
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/2121884731_1353725798_1596421901.mp4'
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/2185825958_982700618_474110725.mp4'
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/147963207_982700618_474110725.mp4'
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/1987376910_982700618_474110725.mp4'
-file 'file:D:/Program Files/Coding/Physics/Manim/Seeing Sound/media/videos/free_membrane/480p15/partial_movie_files/FreeMembraneVibration/2601624085_982700618_474110725.mp4'
